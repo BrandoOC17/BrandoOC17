@@ -11,7 +11,9 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&color=5EEAD4&vCenter=true&repeat=false&width=600&height=50&lines=%E2%96%B8+Sobre+m%C3%AD" alt="Sobre mí"/>
 
-Soy **Full Stack Developer** y estudiante de **Ingeniería de Sistemas e Informática** en la UTP. Construyo aplicaciones web de principio a fin: interfaz, lógica de negocio y base de datos.
+Soy estudiante de **Ingeniería de Sistemas e Informática** en la **Universidad Tecnológica del Perú**, con un gran interés en crecer como **Full Stack Developer**. Me apasiona convertir ideas en aplicaciones web funcionales, cuidando desde la interfaz que ve el usuario hasta la lógica y los datos que la sostienen.
+
+Soy responsable, proactivo y me motiva el **aprendizaje continuo**: cada proyecto es una oportunidad para asumir nuevos retos, mejorar mi código y seguir creciendo.
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&color=5EEAD4&vCenter=true&repeat=false&width=600&height=50&lines=%E2%96%B8+Tecnolog%C3%ADas" alt="Tecnologías"/>
 
