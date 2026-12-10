@@ -13,7 +13,7 @@
 
 Soy **Full Stack Developer** y estudiante de **Ingeniería de Sistemas e Informática** en la UTP. Construyo aplicaciones web de principio a fin: interfaz, lógica de negocio y base de datos.
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&color=5EEAD4&vCenter=true&repeat=false&width=600&height=50&lines=%E2%96%B8+Tech+Stack" alt="Tech Stack"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&color=5EEAD4&vCenter=true&repeat=false&width=600&height=50&lines=%E2%96%B8+Tecnolog%C3%ADas" alt="Tecnologías"/>
 
 <div align="center">
 
@@ -43,19 +43,19 @@ Soy **Full Stack Developer** y estudiante de **Ingeniería de Sistemas e Inform�
 
 Tienda web de videojuegos con catálogo, carrito, pedidos y administración de productos y usuarios.
 
-![Java 21](https://img.shields.io/badge/Java_21-F8C8A0?style=flat-square) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-B7E4C7?style=flat-square) ![Spring Security](https://img.shields.io/badge/Spring_Security-C7E9B0?style=flat-square) ![JWT](https://img.shields.io/badge/JWT-E2C6F5?style=flat-square) ![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-BDE0D0?style=flat-square) ![Thymeleaf](https://img.shields.io/badge/Thymeleaf-A8DADC?style=flat-square) ![Bootstrap](https://img.shields.io/badge/Bootstrap-CDB4F6?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-A9D6F5?style=flat-square)
+<img src="./tags-infinity.svg" alt="Java 21, Spring Boot, Spring Security, JWT, Spring Data JPA, Thymeleaf, Bootstrap, MySQL"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=19&color=93C5FD&vCenter=true&repeat=false&width=600&height=35&lines=Policl%C3%ADnico+Hermano+Andr%C3%A9s" alt="Policlínico Hermano Andrés"/>
 
 Sistema web de reserva de citas médicas, con módulos para paciente, cajero, coordinador y profesional de salud.
 
-![Java 21](https://img.shields.io/badge/Java_21-F8C8A0?style=flat-square) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-B7E4C7?style=flat-square) ![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-BDE0D0?style=flat-square) ![Thymeleaf](https://img.shields.io/badge/Thymeleaf-A8DADC?style=flat-square) ![Bootstrap](https://img.shields.io/badge/Bootstrap-CDB4F6?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-FBE7A1?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-A9D6F5?style=flat-square)
+<img src="./tags-policlinico.svg" alt="Java 21, Spring Boot, Spring Data JPA, Thymeleaf, Bootstrap, JavaScript, MySQL"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=19&color=93C5FD&vCenter=true&repeat=false&width=600&height=35&lines=SmartPark" alt="SmartPark"/>
 
 Gestión de estacionamiento: ingreso de vehículos, pagos, historial, reportes y usuarios.
 
-![Java 21](https://img.shields.io/badge/Java_21-F8C8A0?style=flat-square) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-B7E4C7?style=flat-square) ![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-BDE0D0?style=flat-square) ![Thymeleaf](https://img.shields.io/badge/Thymeleaf-A8DADC?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-B8C9F0?style=flat-square) ![JaCoCo](https://img.shields.io/badge/JaCoCo-F5B7B1?style=flat-square)
+<img src="./tags-smartpark.svg" alt="Java 21, Spring Boot, Spring Data JPA, Thymeleaf, PostgreSQL, JaCoCo"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&color=5EEAD4&vCenter=true&repeat=false&width=600&height=50&lines=%E2%96%B8+Mi+actividad" alt="Mi actividad"/>
 
