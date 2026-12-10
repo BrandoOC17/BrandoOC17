@@ -15,6 +15,8 @@ Soy estudiante de **Ingeniería de Sistemas e Informática** en la **Universidad
 
 Soy responsable, proactivo y me motiva el **aprendizaje continuo**: cada proyecto es una oportunidad para asumir nuevos retos, mejorar mi código y seguir creciendo.
 
+🎯 **Buscando prácticas preprofesionales en desarrollo de software**
+
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&color=5EEAD4&vCenter=true&repeat=false&width=600&height=50&lines=%E2%96%B8+Tecnolog%C3%ADas" alt="Tecnologías"/>
 
 <div align="center">
