@@ -19,7 +19,7 @@ Soy **Full Stack Developer** y estudiante de **Ingenier√≠a de Sistemas e Inform√
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap&theme=dark" alt="HTML, CSS, JavaScript, React, Bootstrap"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,bootstrap&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Bootstrap"/>
 
 **Backend**
 
@@ -27,13 +27,11 @@ Soy **Full Stack Developer** y estudiante de **Ingenier√≠a de Sistemas e Inform√
 
 **Bases de datos**
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark" alt="MySQL, PostgreSQL"/>
-<br/>
-<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge" alt="SQL Server"/>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite&theme=dark" alt="MySQL, PostgreSQL, MongoDB, SQLite"/>
 
 **Herramientas**
 
-<img src="https://skillicons.dev/icons?i=maven,github&theme=dark" alt="Maven, GitHub"/>
+<img src="https://skillicons.dev/icons?i=git,github,maven&theme=dark" alt="Git, GitHub, Maven"/>
 
 </div>
 
