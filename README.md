@@ -21,11 +21,11 @@ Soy responsable, proactivo y me motiva el **aprendizaje continuo**: cada proyect
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,bootstrap&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Bootstrap"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,angular,tailwind,bootstrap&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Angular, Tailwind CSS, Bootstrap"/>
 
 **Backend**
 
-<img src="https://skillicons.dev/icons?i=java,spring,hibernate,py&theme=dark" alt="Java, Spring, Hibernate, Python"/>
+<img src="https://skillicons.dev/icons?i=java,spring,hibernate,py,nodejs,express&theme=dark" alt="Java, Spring, Hibernate, Python, Node.js, Express"/>
 
 **Bases de datos**
 
@@ -33,7 +33,7 @@ Soy responsable, proactivo y me motiva el **aprendizaje continuo**: cada proyect
 
 **Herramientas**
 
-<img src="https://skillicons.dev/icons?i=git,github,maven&theme=dark" alt="Git, GitHub, Maven"/>
+<img src="https://skillicons.dev/icons?i=git,github,maven,vscode,idea,figma,aws&theme=dark" alt="Git, GitHub, Maven, VS Code, IntelliJ IDEA, Figma, AWS"/>
 
 </div>
 
