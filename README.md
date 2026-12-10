@@ -61,6 +61,8 @@ Gestión de estacionamiento: ingreso de vehículos, pagos, historial, reportes y
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&color=5EEAD4&vCenter=true&repeat=false&width=600&height=50&lines=%E2%96%B8+Mi+actividad" alt="Mi actividad"/>
 
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="Mis contribuciones en 3D"/>
+
 <div align="center">
 
 <img src="https://streak-stats.demolab.com?user=BrandoOC17&theme=tokyonight&hide_border=true&locale=es" alt="Racha de contribuciones"/>
